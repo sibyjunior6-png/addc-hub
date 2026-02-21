@@ -1,0 +1,20 @@
+# Ignore WordPress core directories
+/wp-admin/
+/wp-includes/
+
+# Ignore all content except our custom theme and plugins
+/wp-content/*
+!/wp-content/themes/
+!/wp-content/plugins/
+
+# Ignore uploads and other generated content
+/wp-content/uploads/
+/wp-content/upgrade/
+/wp-content/cache/
+
+# Node modules and vendor
+node_modules/
+vendor/
+
+# Environment files
+.env
